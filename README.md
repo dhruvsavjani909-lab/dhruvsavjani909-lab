@@ -64,9 +64,10 @@ A voice-first accounting and billing concept for local kirana shops.
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dhruvsavjani909-lab&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvsavjani909-lab&layout=compact&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=dhruvsavjani909-lab&show_icons=true&theme=tokyonight" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvsavjani909-lab&layout=compact&theme=tokyonight" height="160" />
+</p>
 
 ---
 
